@@ -42,6 +42,6 @@ cd client && npm install && npm run dev # клиент: http://localhost:5173
 
 ### Скриншоты
 
-- [React: инструмент, запрос и фрагмент ответа](docs/screenshots/react.png)
-- [NestJS: инструмент, запрос и фрагмент ответа](docs/screenshots/nest.png)
-- [Приложение после обновления: форма, список и GET в Network](docs/screenshots/app.png)
+- [React: инструмент, запрос и фрагмент ответа](docs/screenshots/react.jpg)
+- [NestJS: инструмент, запрос и фрагмент ответа](docs/screenshots/nest.jpg)
+- [Приложение после обновления: форма, список и GET в Network](docs/screenshots/app.jpg)
